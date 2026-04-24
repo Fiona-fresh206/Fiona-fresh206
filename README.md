@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, world 🌍
 
-<!--
-**Fiona-fresh206/Fiona-fresh206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Fiona-fresh206**, a software engineer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Performance matters
+- 📫 Reach me through GitHub
+- 👯 Looking to collaborate on open source
+- 🎯 Goal: ship something useful every week
+- 🧠 Lifelong learner
+
+## Tech
+
+`Flask` `Sinatra` `Nuxt` `Axum`
+
+---
+
+_Weekend coder._
